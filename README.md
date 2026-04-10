@@ -1,6 +1,6 @@
-? DBC-POF ? Semantic Firewall (Proof of Concept)                                                                                                             
+ DBC-POF Semantic Firewall (Proof of Concept)                                                                                                             
                                                             
-  Maka Security Solutions                                                                                                                                    
+                    
                                                                                                                                                              
   A schema contract enforcement system that controls what facts data producers are allowed to emit. Built for multi-collaborator repositories where          
   vocabulary discipline must be enforced at both development time and runtime.
